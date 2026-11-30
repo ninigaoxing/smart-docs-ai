@@ -1,0 +1,7 @@
+# 直接运行依赖，已在 Python 3.13.9 完整安装验证
+fastapi==0.165.0
+httpx==0.29.0
+PyMuPDF==2.2
+python-multipart==0.0.34
+starlette==1.10.0
+uvicorn==0.54.0
