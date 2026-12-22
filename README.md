@@ -1,5 +1,8 @@
 # SmartDocs AI
 
+> ⚠️ 本仓库为旧版，已被 [SmartDocs AI v2](https://github.com/ninigaoxing/smart-docs-ai-v2) 取代，新版增加了 Qdrant 向量库、BM25 混合检索与 DeepSeek 主问答。建议查看 v2。
+
+
 上传一份文本型 PDF，用关键词、字符相似度或语义检索相关片段，让本机 Ollama 根据片段回答问题。回答附带 PDF 页码，可直接展开对应原文。
 
 ## 本机启动
